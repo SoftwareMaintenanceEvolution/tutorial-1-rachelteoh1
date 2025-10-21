@@ -1,11 +1,22 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/LQr4ft17)
-# Introduction
-Hi! I'm [Your Name], a student in the Framework-Based Software Design and Development course. 
-I [expect to learn a lot about modern software maintenance practices and how to work with legacy systems].
+# 👋 Hi, I'm Rachel
 
-![My Image](image.jpg)  <!-- Link to the uploaded image -->
+🎓 **Software Engineering Student**  
+💡 Passionate about coding, problem-solving, and open-source collaboration.
 
-## GitHub Profile
+## 🌱 Current Goals
+- Learning advanced software design and architecture.
+- Collaborating on real-world development projects.
+- Building a strong foundation in full-stack development.
 
-You can view my personalized GitHub profile [here, insert link to your github profile]
+## 🎯 Expectation from This Course
+I aim to deepen my understanding of software engineering principles, gain hands-on experience with modern tools, and contribute effectively to open-source projects.
 
+## ⚙️ Technologies & Tools
+- Languages: Python, JavaScript, Java, C++
+- Tools: Git, GitHub, Docker, VS Code
+- Frameworks: React, Node.js, Django
+
+## ✨ Fun Fact
+I believe every line of code is a small piece of art.
+
+![Profile Image](https://github.com/rachelteoh1/tutorial-1-rachelteoh1/blob/profile-upload/rachel_image.png.jpg?raw=true)
