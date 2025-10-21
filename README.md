@@ -14,7 +14,7 @@ I aim to deepen my understanding of software engineering principles, gain hands-
 ## ⚙️ Technologies & Tools
 - Languages: Python, JavaScript, Java, C++
 - Tools: Git, GitHub, Docker, VS Code
-- Frameworks: React, Node.js, Django
+- Frameworks: React, Node.js, React Native, Next.js
 
 ## ✨ Fun Fact
 I believe every line of code is a small piece of art.
